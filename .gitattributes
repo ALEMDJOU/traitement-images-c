@@ -1,0 +1,15 @@
+# Fins de ligne normalisees (LF dans le depot)
+* text=auto eol=lf
+
+# Scripts Windows : CRLF obligatoire pour cmd.exe
+*.bat text eol=crlf
+
+# Fichiers binaires
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.pdf  binary
+
+# Code tiers : exclu des statistiques de langage de GitHub
+third_party/** linguist-vendored
+docs/**        linguist-documentation

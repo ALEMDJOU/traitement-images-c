@@ -1,0 +1,29 @@
+# Compilation
+build/
+build-*/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.out
+
+# Resultats generes par les exemples
+resultats/
+/contours.png
+/masque.png
+/einstein_sobel.png
+test_tmp.pgm
+
+# Code::Blocks (fichiers propres a chaque utilisateur)
+*.layout
+*.depend
+*.cbTemp
+
+# Editeurs et systeme
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
